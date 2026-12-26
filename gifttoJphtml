@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Para Juanpa</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#fff6e5}*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:#143f45;color:var(--ink);font:400 24px/1.35 "Patrick Hand","Comic Sans MS",ui-rounded,system-ui,sans-serif;overflow-x:clip}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;overflow:hidden;background:#1d5c66}
+header{flex:none;width:100%;max-width:540px;min-height:352px;padding:40px 22px 0;text-align:center}
+h1{font-weight:400;font-size:46px;line-height:1.05;margin:0 0 12px}#msg{margin:0 auto 14px;min-height:196px;max-width:22em;white-space:pre-line;text-wrap:balance}
+button{font:400 22px "Patrick Hand","Comic Sans MS",ui-rounded,system-ui,sans-serif;min-height:50px;padding:6px 28px;border:0;border-radius:25px;background:#ffd978;color:#3a1a2b;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+svg{flex:1 0 300px;width:100%;max-width:640px;overflow:visible;display:block}
+svg g{transition:transform 1s cubic-bezier(.4,1.3,.6,1),opacity .6s}.luz{opacity:.22;transition:opacity .6s}
+#t,#r,#h{transform:translateX(18px)}[data-p="1"] :is(#t,#r,#h){transform:translateX(66px)}[data-p="2"] :is(#t,#r,#h){transform:translateX(118px)}
+[data-p="3"] :is(#t,#h){transform:translate(216px,-78px)}[data-p="3"] #r{transform:translate(236px,24px)}
+main:not([data-p="0"]) .l1,[data-p="2"] .l2,[data-p="3"] .luz{opacity:1}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main data-p="0"><header><h1>Para Juanpa</h1><p id="msg" aria-live="polite">Juanpa, este mono te trae algo.</p><button id="b">Ver qué trae</button></header>
+<svg viewBox="0 0 400 330" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Un mono con un regalo y una estrella junto a un árbol de Navidad"><path d="M-1300 262Q-500 236 0 262T700 250 1700 262V1500H-1300Z" fill="#143f45"/><rect x="310" y="236" width="20" height="38" rx="4" fill="#6b3b2a"/><path d="M320 160L378 236Q320 252 262 236Z" fill="#1f6b4c" stroke="#1f6b4c" stroke-width="8" stroke-linejoin="round"/><path d="M320 128L364 198Q320 214 276 198Z" fill="#27805a" stroke="#27805a" stroke-width="8" stroke-linejoin="round"/><path d="M320 100L350 160Q320 176 290 160Z" fill="#319468" stroke="#319468" stroke-width="8" stroke-linejoin="round"/><circle class="luz l1" cx="312" cy="142" r="6" fill="#ffe08a"/><circle class="luz l2" cx="332" cy="152" r="6" fill="#ff7d6b"/><circle class="luz l3" cx="296" cy="172" r="6" fill="#8fe3ff"/><circle class="luz l1" cx="320" cy="182" r="6" fill="#fff6e5"/><circle class="luz l2" cx="346" cy="188" r="6" fill="#ffe08a"/><circle class="luz l3" cx="286" cy="212" r="6" fill="#ff7d6b"/><circle class="luz l1" cx="312" cy="222" r="6" fill="#8fe3ff"/><circle class="luz l2" cx="340" cy="226" r="6" fill="#fff6e5"/><circle class="luz l3" cx="364" cy="220" r="6" fill="#ffe08a"/>
+<g id="t"><path d="M30 256Q-14 262-10 226T14 216" stroke="#7a4a33" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M40 250V268M62 250V268" stroke="#7a4a33" stroke-width="13" stroke-linecap="round"/><ellipse cx="38" cy="272" rx="12" ry="6" fill="#f2c79b"/><ellipse cx="66" cy="272" rx="12" ry="6" fill="#f2c79b"/>
+<path d="M66 224Q92 222 103 190" stroke="#7a4a33" stroke-width="12" fill="none" stroke-linecap="round"/>
+<ellipse cx="51" cy="236" rx="24" ry="28" fill="#8a563b"/><ellipse cx="53" cy="240" rx="14" ry="19" fill="#f2c79b"/>
+<circle cx="22" cy="186" r="12" fill="#8a563b"/><circle cx="80" cy="186" r="12" fill="#8a563b"/><circle cx="22" cy="186" r="6.5" fill="#f2c79b"/><circle cx="80" cy="186" r="6.5" fill="#f2c79b"/>
+<circle cx="51" cy="184" r="29" fill="#8a563b"/><path d="M44 157q2-12 10-10-4 4 0 9" fill="#8a563b"/>
+<path d="M51 176C44 162 28 168 30 182 31 188 33 190 33 194 34 206 44 210 51 210S68 206 69 194C69 190 71 188 72 182 74 168 58 162 51 176Z" fill="#f2c79b"/>
+<circle cx="42" cy="183" r="4" fill="#2a1c1a"/><circle cx="60" cy="183" r="4" fill="#2a1c1a"/><path d="M48 191h1M54 191h1" stroke="#2a1c1a" stroke-width="3" stroke-linecap="round"/><path d="M41 197q10 10 20 0" stroke="#2a1c1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="104" cy="188" r="7" fill="#f2c79b"/><path transform="translate(104 170) scale(1.7)" d="M0-12 3.5-4 12-3 5.5 3 7.5 11.5 0 7-7.5 11.5-5.5 3-12-3-3.5-4Z" fill="#ffe08a" stroke="#ffe08a" stroke-width="3" stroke-linejoin="round"/></g>
+<g id="r"><rect x="-6" y="222" width="36" height="30" rx="4" fill="#ff6b6b"/><path d="M12 222v30M-6 237h36" stroke="#fff6e5" stroke-width="5"/><path d="M12 222q-14-14-16-3t16 3q14-14 16-3t-16 3" fill="#fff6e5" stroke="#fff6e5" stroke-width="3"/></g>
+<g id="h"><path d="M34 224Q20 226 14 240" stroke="#7a4a33" stroke-width="11" fill="none" stroke-linecap="round"/><circle cx="14" cy="241" r="7" fill="#f2c79b"/></g></svg></main>
+<script>{const M=["Juanpa, este mono te trae algo.", "Te dije que te iba a dar algo por Navidad, bro.", "Bro, qué bueno haber coincidido contigo y con la Sofi este semestre. Me divertí bastante con ustedes. Que te vaya increíble allá, y no te pierdas.", "Misión cumplida. Feliz Navidad, bro. El próximo plan lo eliges tú.\nJoel"],B=["Ver qué trae", "Seguir", "Que trepe", "Verlo otra vez"],m=document.querySelector('main'),b=document.getElementById('b');let p=0;
+b.onclick=()=>{p=(p+1)%4;m.dataset.p=p;document.getElementById('msg').textContent=M[p];b.textContent=B[p]}}</script></body></html>
